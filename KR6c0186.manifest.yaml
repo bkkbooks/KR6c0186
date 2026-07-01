@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6c0186/v1
+canonical_location: https://kanripo.org/bkk/KR6c0186/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若心經如是經義
+  identifiers:
+    alt_id:
+    - X26n0567
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0567.xml
+    old_id: X26n0567
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0186_000.yaml, hash: 'sha256:aa4929ea32f3cdfd81014d00eff9958d014da93c5d41eebf1e08c2ce25c62337'}
+  - {seq: 1, filename: KR6c0186_001.yaml, hash: 'sha256:b13547721bc3ec387cf79aa28f7318bc73ba6a85379a680dfcdceb5bf46d68d9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0186_001.markers.yaml, hash: 'sha256:68a6ea7c54fef4edc3a12ba34872416a071fac1314e783e8fecf7ca4ea390cc9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0186_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 3535
+  label: 摩訶般若波羅蜜多心經
+  type: juan
+  level: 1
+hash: sha256:2dea2de58603833ec9baa5d737cf7fb85f5b76294869d48a86a8a0a50e40c519
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
